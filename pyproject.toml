@@ -16,7 +16,7 @@ slowapi = "^0.1.9"
 [tool.poetry.group.dev.dependencies]
 pytest = "^9.0.3"
 pytest-cov = "^7.0.0"
-httpx = "^0.28.1"
+httpx = ">=0.28.1,<0.30.0"
 ruff = ">=0.14.11,<0.17.0"
 python-semantic-release = ">=9,<11"
 
